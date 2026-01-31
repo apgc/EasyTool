@@ -1,0 +1,3 @@
+# EasyTool
+
+Windows utility tool.
